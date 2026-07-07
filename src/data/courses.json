@@ -1,0 +1,68 @@
+[
+  {
+    "id": "javascript-fundamentals",
+    "title": "مبانی JavaScript: از صفر تا حرفه‌ای",
+    "description": "پایه‌ای محکم در JavaScript مدرن بسازید. متغیرها، توابع، کلوژرها، حلقه‌ی رویداد، async/await و دستکاری DOM را از طریق پروژه‌های عملی که می‌توانید مستقیماً در نمونه‌کار خود قرار دهید، یاد بگیرید.",
+    "type": "free",
+    "price": 0,
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "instructor": "مایا چن",
+    "duration": 8,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "react-mastery",
+    "title": "تسلط بر React: کامپوننت‌ها، هوک‌ها و معماری",
+    "description": "فراتر از آموزش‌های مقدماتی بروید و یاد بگیرید حرفه‌ای‌ها چگونه اپلیکیشن‌های واقعی React را ساختار می‌دهند. شامل هوک‌ها، Context، بهینه‌سازی عملکرد، تست‌نویسی و الگوهای طراحی استفاده‌شده در پروژه‌های واقعی.",
+    "type": "premium",
+    "price": 49,
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+    "instructor": "دنیل اوسی",
+    "duration": 14,
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "python-for-everyone",
+    "title": "Python برای همه: برنامه‌نویسی به زبان ساده",
+    "description": "یک مقدمه‌ی دوستانه و پروژه‌محور بر Python که شامل نحو، ساختارهای داده، کار با فایل و اسکریپت‌نویسی است. مناسب برای مبتدیان کامل که می‌خواهند اولین برنامه‌های واقعی خود را بنویسند.",
+    "type": "free",
+    "price": 0,
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "instructor": "پریا نایر",
+    "duration": 10,
+    "difficulty": "beginner"
+  },
+  {
+    "id": "mern-stack-bootcamp",
+    "title": "بوت‌کمپ MERN Stack: ساخت و انتشار اپلیکیشن‌های کامل",
+    "description": "طراحی، ساخت و استقرار اپلیکیشن‌های full-stack با MongoDB، Express، React و Node.js. شامل احراز هویت، REST API، مدل‌سازی پایگاه داده و یک پروژه‌ی نهایی مستقر شده روی کلاود.",
+    "type": "premium",
+    "price": 89,
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "instructor": "یوناس وبر",
+    "duration": 22,
+    "difficulty": "advanced"
+  },
+  {
+    "id": "ai-ml-foundations",
+    "title": "مبانی هوش مصنوعی و یادگیری ماشین",
+    "description": "پیش از ورود به ساخت مدل‌های عملی با Python، NumPy و scikit-learn، ریاضیات و شهود پشت یادگیری ماشین را درک کنید. شامل یادگیری نظارت‌شده، مبانی شبکه‌های عصبی و ارزیابی مدل.",
+    "type": "premium",
+    "price": 99,
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+    "instructor": "دکتر آمارا ابراهیم",
+    "duration": 18,
+    "difficulty": "advanced"
+  },
+  {
+    "id": "cybersecurity-essentials",
+    "title": "مبانی امنیت سایبری: مانند یک مدافع فکر کنید",
+    "description": "مبانی امنیت شبکه، بردارهای حمله‌ی رایج، مدل‌سازی تهدید و شیوه‌های کدنویسی امن را یاد بگیرید. شامل آزمایشگاه‌های عملی برای سخت‌سازی سیستم‌ها و شناسایی حملات مهندسی اجتماعی.",
+    "type": "free",
+    "price": 0,
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "instructor": "مارکوس ریس",
+    "duration": 9,
+    "difficulty": "intermediate"
+  }
+]

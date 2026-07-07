@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "Bash(rm -f \"C:/Users/OpenCode/AppData/Local/Temp/claude/C--Users-OpenCode-Desktop-OpenCode-opencode/5d0c3fc6-94d5-4f2e-b534-f4031b2e69f2/scratchpad/shots\"/rtl-*.png)",
+      "Bash(NODE_PATH=\"C:/Users/OpenCode/Desktop/OpenCode/opencode/node_modules\" node \"C:/Users/OpenCode/AppData/Local/Temp/claude/C--Users-OpenCode-Desktop-OpenCode-opencode/5d0c3fc6-94d5-4f2e-b534-f4031b2e69f2/scratchpad/rtl-smoke-test.js\")",
+      "Bash(NODE_PATH=\"C:/Users/OpenCode/Desktop/OpenCode/opencode/node_modules\" node \"C:/Users/OpenCode/AppData/Local/Temp/claude/C--Users-OpenCode-Desktop-OpenCode-opencode/5d0c3fc6-94d5-4f2e-b534-f4031b2e69f2/scratchpad/rtl-smoke-test2.js\")",
+      "Bash(netstat -ano)"
+    ]
+  }
+}
